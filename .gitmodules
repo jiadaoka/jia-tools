@@ -1,0 +1,6 @@
+[submodule "Agent Skills for Dart"]
+	path = Agent Skills for Dart
+	url = https://github.com/dart-lang/skills.git
+[submodule "Flutter Agent Plugins"]
+	path = Flutter Agent Plugins
+	url = https://github.com/flutter/agent-plugins.git
