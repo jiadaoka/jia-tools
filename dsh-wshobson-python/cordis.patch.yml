@@ -1,0 +1,15 @@
+# dsh-wshobson-python 的 bundle patch（宿主平面）。
+#
+# package.json 声明了 `"dsh": { "bundle": { "patch": "./cordis.patch.yml" } }`，
+# `dsh plugin --profile web add <本包>` 安装后随 profile 的 bundles 顺序叠加进宿主。
+# 本地开发不起 profile 也能试：dsh web --patch ./cordis.patch.yml
+#
+# 可选 config（默认值见 README）：
+#   enabled: false          # 整体停用
+#   skills: false           # 只停用技能侧
+#   projectScope: python    # 不写 = 全部 16 条可见；其他值 = 0 条
+#   sources: [...]          # 覆盖来源清单（dir、include、exclude、scopes、rankBase）
+
+- insert:
+    - id: wshobson-python
+      name: dsh-wshobson-python

@@ -7,3 +7,6 @@
 [submodule "antfu-vue"]
 	path = antfu-vue
 	url = https://github.com/antfu/skills.git
+[submodule "agents"]
+	path = agents
+	url = https://github.com/wshobson/agents.git
