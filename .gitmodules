@@ -4,3 +4,6 @@
 [submodule "Flutter Agent Plugins"]
 	path = Flutter Agent Plugins
 	url = https://github.com/flutter/agent-plugins.git
+[submodule "antfu-vue"]
+	path = antfu-vue
+	url = https://github.com/antfu/skills.git
